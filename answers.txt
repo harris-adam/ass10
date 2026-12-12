@@ -1,0 +1,35 @@
+Name: Harris Adam
+
+1. Instead of always taking the cheapest edge that connects a new vertex to
+the tree, always take the most expensive one. 
+
+2. A minimum spanning tree connects every vertex with the smallest total edge
+weight, a Traveling Salesman solution is a single
+closed tour that visits every vertex exactly once and returns to the start,
+with the smallest total distance. An MST is a tree with branches, so it can
+have vertices with more than two edges.
+
+3. Adjacency matrix for 5 vertices of cityGraph2.
+
+                 | Seattle | San Francisco | Los Angeles | Riverside | Phoenix |
+  ---------------+---------+---------------+-------------+-----------+---------+
+  Seattle        |    0    |      678      |      0      |     0     |    0    |
+  San Francisco  |   678   |       0       |     348     |    386    |    0    |
+  Los Angeles    |    0    |      348      |      0      |     50    |   357   |
+  Riverside      |    0    |      386      |     50      |      0    |   307   |
+  Phoenix        |    0    |       0       |     357     |    307    |    0    |
+
+4. A binary-heap priority queue it is O(E log V). Without one The
+heap can find and remove the cheapest edge in O(log n) time, while a plain
+scan has to check many edges every time, which takes O(V) per step and O(V)
+steps.
+
+5. It is greedy because at every step it makes the choice that looks best
+right now, adding the cheapest edge that connects a new vertex to the tree,
+and it never goes back to undo that choice.
+
+6. The Bellman Ford algorithm was first proposed by Alfonso Shimbel in 1955, but it is named after
+Richard Bellman and Lester Ford Jr who published it in 1958 and 1956. Shimbel
+did not get the credit because the later papers were more widely read and
+better known.
+
